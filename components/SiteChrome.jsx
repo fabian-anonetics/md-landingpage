@@ -32,8 +32,7 @@ export default function SiteChrome({ children }) {
   const introRef = useRef(null);
 
   useEffect(() => {
-    if (reduce === null) return undefined;
-    if (reduce) {
+    if (reduce === true) {
       setPhase("done");
       return undefined;
     }

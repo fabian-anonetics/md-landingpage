@@ -223,6 +223,20 @@ button {
   padding: clamp(2.35rem, 5vh, 3.75rem) 0 clamp(3.5rem, 8vh, 6rem);
 }
 
+.lead {
+  grid-column: 2;
+  align-self: start;
+  margin: 0;
+}
+
+.lead p {
+  margin: 0;
+}
+
+.lead p + p {
+  margin-top: 1rem;
+}
+
 .hang {
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
