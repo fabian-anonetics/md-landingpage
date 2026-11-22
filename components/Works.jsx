@@ -68,12 +68,13 @@ const works = [
     src: "/images/binnenalster-2026.jpg?v=7",
     width: 2368,
     height: 1776,
-    alt: "Zufrierende Binnenalster, 2026, Acryl auf Leinwand.",
+    alt: "Zufrierende Binnenalster, 2026, Acryl auf Leinwand, 30 × 40 cm.",
     title: "Zufrierende Binnenalster",
     year: "2026",
     material: "Acryl auf Leinwand",
-    widthCm: 29.6,
-    layout: 36,
+    size: "30 × 40 cm",
+    widthCm: 40,
+    layout: 49,
   }),
   work({
     src: "/images/aussenalster-2025.jpg?v=7",
@@ -112,9 +113,9 @@ const works = [
     layout: 76,
   }),
   work({
-    src: "/images/korkeichen-2024.jpg?v=7",
-    width: 2128,
-    height: 1520,
+    src: "/images/korkeichen-2024.jpg?v=8",
+    width: 1360,
+    height: 981,
     alt: "Korkeichen bei Castellar de la Frontera, 2024, Acryl auf Leinwand, 100 × 140 cm.",
     title: "Korkeichen bei Castellar de la Frontera",
     year: "2024",
@@ -124,9 +125,9 @@ const works = [
     layout: 100,
   }),
   work({
-    src: "/images/winterimpression-2024.jpg?v=7",
-    width: 2064,
-    height: 1392,
+    src: "/images/winterimpression-2024.jpg?v=8",
+    width: 3411,
+    height: 2270,
     alt: "Winterimpression am Alsterlauf, 2024, Acryl auf Leinwand, 40 × 60 cm.",
     title: "Winterimpression am Alsterlauf",
     year: "2024",
@@ -308,7 +309,7 @@ export default function Works() {
                     Ich wurde 1966 in Bayreuth geboren. Aufgewachsen und zur Schule
                     gegangen bin ich an der Bergstraße in Südhessen. Nach dem Abitur
                     und dem Wehrdienst begann ich 1987 das Studium der Medizin in Kiel,
-                    das ich 1994 abschloss. Ein Jahr später promovierte ich. In den
+                    das ich 1994 abschloss. Im gleichen Jahr promovierte ich. In den
                     folgenden Jahren bildete ich mich zunächst zum Facharzt für
                     Neurologie, dann zum Facharzt für Psychiatrie weiter. 2007 zog ich
                     mit meiner Frau und meinen beiden Kindern nach Hamburg, wo ich

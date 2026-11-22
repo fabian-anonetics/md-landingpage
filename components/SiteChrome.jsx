@@ -8,7 +8,7 @@ import { ease } from "../lib/motion";
 import { BootContext } from "./boot";
 
 const links = [
-  { href: "/", label: "Werke" },
+  { href: "/", label: "Werkauswahl" },
   { href: "/kontakt", label: "Kontakt" },
   { href: "/impressum", label: "Impressum" },
 ];
