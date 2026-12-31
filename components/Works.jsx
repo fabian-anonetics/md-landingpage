@@ -239,7 +239,7 @@ const works = [
 
 const rows = [
   { kind: "intro" },
-  { kind: "full", align: "end", items: [works[0]] },
+  { kind: "full", align: "center", items: [works[0]] },
   { kind: "full", align: "start", items: [works[1]] },
   { kind: "full", align: "end", items: [works[2]] },
   { kind: "full", align: "start", items: [works[3]] },

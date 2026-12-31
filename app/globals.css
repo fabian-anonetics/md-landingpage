@@ -264,6 +264,15 @@ button {
   justify-content: flex-end;
 }
 
+.row-full.align-center,
+.row-pair.align-center {
+  justify-content: center;
+}
+
+.intro-row + .row-full {
+  margin-top: clamp(3.4rem, 7.5vh, 5.4rem);
+}
+
 .row-pair {
   gap: clamp(2rem, 4vw, 3.75rem);
 }
@@ -430,6 +439,10 @@ button {
 
   .row-pair .work + .work {
     margin-top: 0;
+  }
+
+  .intro-row + .row-full {
+    margin-top: 4.5rem;
   }
 
   .work {
