@@ -17,6 +17,18 @@ function work(data) {
 
 const works = [
   work({
+    src: "/images/morgenkaffee-2026.jpg?v=1",
+    width: 1296,
+    height: 1600,
+    alt: "Morgenkaffee, 2026, Acryl auf Malkarton, 40 × 50 cm.",
+    title: "Morgenkaffee",
+    year: "2026",
+    material: "Acryl auf Malkarton",
+    size: "40 × 50 cm",
+    widthCm: 40,
+    layout: 38,
+  }),
+  work({
     src: "/images/pinienwald-barbate-2026.jpg?v=7",
     width: 2400,
     height: 1423,
@@ -227,20 +239,21 @@ const works = [
 
 const rows = [
   { kind: "intro" },
-  { kind: "full", align: "start", items: [works[0]] },
-  { kind: "full", align: "end", items: [works[1]] },
-  { kind: "full", align: "start", items: [works[2]] },
+  { kind: "full", align: "end", items: [works[0]] },
+  { kind: "full", align: "start", items: [works[1]] },
+  { kind: "full", align: "end", items: [works[2]] },
   { kind: "full", align: "start", items: [works[3]] },
-  { kind: "pair", align: "start", items: [works[4], works[5]] },
-  { kind: "full", align: "end", items: [works[6]] },
-  { kind: "full", align: "start", items: [works[7]] },
+  { kind: "full", align: "start", items: [works[4]] },
+  { kind: "pair", align: "start", items: [works[5], works[6]] },
+  { kind: "full", align: "end", items: [works[7]] },
   { kind: "full", align: "start", items: [works[8]] },
-  { kind: "full", align: "end", items: [works[9]] },
-  { kind: "full", align: "start", items: [works[10]] },
+  { kind: "full", align: "start", items: [works[9]] },
+  { kind: "full", align: "end", items: [works[10]] },
   { kind: "full", align: "start", items: [works[11]] },
-  { kind: "pair", align: "end", items: [works[12], works[13]] },
-  { kind: "full", align: "start", items: [works[14]] },
-  { kind: "pair", align: "start", items: [works[15], works[16]] },
+  { kind: "full", align: "start", items: [works[12]] },
+  { kind: "pair", align: "end", items: [works[13], works[14]] },
+  { kind: "full", align: "start", items: [works[15]] },
+  { kind: "pair", align: "start", items: [works[16], works[17]] },
 ];
 
 const garden = {
